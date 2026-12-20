@@ -1,8 +1,8 @@
-name = "Павел"
+name = "Слава"
 
 print(f"Здравствуйте, {name}!")
 
 print("Конец программы")
-print("THE END!")
+print(":)")
 
 print("ddsadsdsdf")
